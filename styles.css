@@ -307,4 +307,40 @@ label span, .label {
   font-weight: 500;
 }
 .chip.on { background: var(--ink); color: var(--paper); }
+.views { margin-top: 1rem; }
+.gap { margin-top: 0.75rem; }
+.hint { margin: 0.5rem 0 0; color: var(--mute); font-size: 0.875rem; }
+.goal { display: block; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+#goal-track { margin-top: 0.75rem; }
+
+.month-row {
+  display: block;
+  width: 100%;
+  margin-top: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--card);
+  color: inherit;
+  text-align: left;
+}
+.month-row:hover { border-color: var(--mute); }
+.month-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; font-weight: 600; }
+.month-head .money { font-family: var(--mono); font-weight: 500; font-variant-numeric: tabular-nums; }
+.money.up { color: var(--up); }
+.money.down { color: var(--down); }
+.month-row .bar-row { display: block; margin-top: 0.5rem; }
+.month-row .track, .month-row .fill { display: block; }
+.month-row .hint { display: block; }
+
+.tips { margin: 0.5rem 0 0; padding-left: 1.125rem; font-size: 0.9375rem; }
+.tips li { margin-top: 0.5rem; }
+.limit { margin-top: 1rem; }
+.limit label { display: grid; grid-template-columns: minmax(0, 1fr) 9rem; align-items: center; gap: 0.75rem; }
+.limit label span { margin: 0; }
+.limit input { font-family: var(--mono); text-align: right; }
+.limit .track { margin-top: 0.5rem; }
+.limit .hint { margin-top: 0.25rem; }
+.limit .hint.over { color: var(--down); }
+
 .hidden { display: none; }

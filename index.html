@@ -35,6 +35,13 @@
         </div>
       </header>
 
+      <div class="seg views" id="views" role="group" aria-label="Chọn mục">
+        <button type="button" class="on" data-view="book" aria-pressed="true">Sổ</button>
+        <button type="button" data-view="history" aria-pressed="false">Lịch sử</button>
+        <button type="button" data-view="save" aria-pressed="false">Tiết kiệm</button>
+      </div>
+
+      <div id="view-book">
       <section class="summary">
         <p class="kicker">Còn lại</p>
         <p class="left up" id="left">0 ₫</p>
@@ -73,6 +80,48 @@
       <div class="links hidden" id="extra">
         <button class="ghost" id="export" type="button">Tải CSV tháng này</button>
         <button class="ghost" id="clear" type="button">Xóa hết</button>
+      </div>
+      </div>
+
+      <div id="view-history" class="hidden">
+        <section class="summary">
+          <p class="kicker">Còn lại cả năm</p>
+          <p class="left up" id="year-left">0 ₫</p>
+          <dl class="pair">
+            <div>
+              <dt>Thu</dt>
+              <dd id="year-income">0 ₫</dd>
+            </div>
+            <div>
+              <dt>Chi</dt>
+              <dd id="year-expense">0 ₫</dd>
+            </div>
+          </dl>
+          <p class="hint" id="year-average"></p>
+        </section>
+        <div id="months"></div>
+      </div>
+
+      <div id="view-save" class="hidden">
+        <section class="summary">
+          <p class="kicker">Để dành được trong tháng</p>
+          <p class="left up" id="saved">0 ₫</p>
+          <div class="track" id="goal-track"><div class="fill up" id="goal-fill"></div></div>
+          <p class="hint" id="goal-text"></p>
+          <label class="goal">
+            <span>Mục tiêu để dành mỗi tháng</span>
+            <input id="goal" inputmode="numeric" placeholder="Ví dụ 3.000.000" autocomplete="off" />
+          </label>
+        </section>
+        <section class="card gap">
+          <h2>Gợi ý</h2>
+          <ul class="tips" id="tips"></ul>
+        </section>
+        <section class="card gap">
+          <h2>Hạn mức chi mỗi tháng</h2>
+          <p class="hint">Để trống nếu không muốn giới hạn nhóm đó.</p>
+          <div id="limits"></div>
+        </section>
       </div>
     </main>
 
